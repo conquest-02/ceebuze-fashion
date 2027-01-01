@@ -1,0 +1,12 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Page not found | CEEBUZE FASHION</title>
+<body style="font-family:sans-serif;text-align:center;padding:40px 20px">
+<h1>Page not found</h1>
+<p><a id="home" href="/">Go to CEEBUZE FASHION</a></p>
+<script>
+const repo = location.pathname.split("/")[1];
+if (location.hostname.endsWith("github.io") && repo) document.getElementById("home").href = "/" + repo + "/";
+</script>

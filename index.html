@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="description" content="CEEBUZE FASHION: clothing made to order and ready to buy. See the collection and how we make it.">
+<link rel="icon" href="favicon.svg">
+<title>CEEBUZE FASHION</title>
+<meta name="claude:search" content="Website for CEEBUZE FASHION, a fashion design business. Visitors browse clothing available to make or buy and watch videos of the cloth-making process. Editors can add and remove items and videos.">
+<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:wght@600&family=Figtree:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<header><h1><a class="logo" href="#collection">CEEBUZE FASHION</a></h1><p>Clothing made to order and ready to buy.</p>
+<button id="menu" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
+<nav id="nav"><a href="#collection">Collection</a><a href="#making">How we make it</a></nav></header>
+<main>
+<form id="login" hidden><strong>Admin sign in</strong>
+<input id="email" type="email" placeholder="Email" required>
+<input id="password" type="password" placeholder="Password" required>
+<button>Sign in</button></form>
+<form id="form" hidden><strong id="ft"></strong>
+<input id="name" placeholder="Title" required maxlength="80">
+<input id="info" placeholder="Price or short note" maxlength="120">
+<input id="file" type="file" required>
+<button>Add</button><button type="button" id="out">Sign out</button></form>
+<p id="msg" role="status"></p>
+<div class="grid" id="list"></div></main>
+<footer><nav class="foot"><a href="#collection">Collection</a><a href="#making">How we make it</a></nav>
+<p id="contact"></p><p>© <span id="year"></span> CEEBUZE FASHION</p></footer>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.4/dist/umd/supabase.js"></script>
+<script src="config.js"></script>
+<script src="script.js"></script>
+</html>
